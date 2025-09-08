@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "lIcf1wL1D/prRKZHRJYSLc5WOTkkWib4SmS8xPltNT/dZ85e/omXMldbkBVYcV0MHjaG6mIApFhdYUMB1tXJ5A==",
+  "dgSpecHash": "Rd2old2fFpljg5Y8uuk2Isrdp4RVxV3OtDEvQQz4CcoqdziSZ+nBc2oaEm7diuDCx3WvC4peEEaMPM2LKc8JgQ==",
   "success": false,
   "projectFilePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local\\",
   "expectedPackageFiles": [
+    "C:\\Users\\HP\\.nuget\\packages\\avalonedit\\6.0.1\\avalonedit.6.0.1.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\azure.core\\1.18.0\\azure.core.1.18.0.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\closedxml\\0.95.4\\closedxml.0.95.4.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\csvhelper\\16.0.0\\csvhelper.16.0.0.nupkg.sha512",
@@ -98,6 +99,7 @@
     "C:\\Users\\HP\\.nuget\\packages\\npoi\\2.5.5\\npoi.2.5.5.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\polly\\7.1.0\\polly.7.1.0.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\portable.bouncycastle\\1.9.0\\portable.bouncycastle.1.9.0.nupkg.sha512",
+    "C:\\Users\\HP\\.nuget\\packages\\restsharp\\106.15.0\\restsharp.106.15.0.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\runtime.any.system.collections\\4.3.0\\runtime.any.system.collections.4.3.0.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\runtime.any.system.diagnostics.tools\\4.3.0\\runtime.any.system.diagnostics.tools.4.3.0.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\runtime.any.system.diagnostics.tracing\\4.3.0\\runtime.any.system.diagnostics.tracing.4.3.0.nupkg.sha512",
@@ -146,6 +148,7 @@
     "C:\\Users\\HP\\.nuget\\packages\\runtime.win7-x64.runtime.native.system.io.compression\\4.3.0\\runtime.win7-x64.runtime.native.system.io.compression.4.3.0.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\runtime.win7.system.private.uri\\4.3.0\\runtime.win7.system.private.uri.4.3.0.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\sharpziplib\\1.3.3\\sharpziplib.1.3.3.nupkg.sha512",
+    "C:\\Users\\HP\\.nuget\\packages\\system.activities.viewmodels\\1.0.0-20220315.1\\system.activities.viewmodels.1.0.0-20220315.1.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\system.appcontext\\4.3.0\\system.appcontext.4.3.0.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\system.codedom\\5.0.0\\system.codedom.5.0.0.nupkg.sha512",
@@ -265,7 +268,8 @@
     "C:\\Users\\HP\\.nuget\\packages\\uipath.system.activities\\22.4.1\\uipath.system.activities.22.4.1.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\uipath.telemetry.client\\1.5.3\\uipath.telemetry.client.1.5.3.nupkg.sha512",
     "C:\\Users\\HP\\.nuget\\packages\\uipath.uiautomation.activities\\22.4.5\\uipath.uiautomation.activities.22.4.5.nupkg.sha512",
-    "C:\\Users\\HP\\.nuget\\packages\\uipath.vision\\3.3.0\\uipath.vision.3.3.0.nupkg.sha512"
+    "C:\\Users\\HP\\.nuget\\packages\\uipath.vision\\3.3.0\\uipath.vision.3.3.0.nupkg.sha512",
+    "C:\\Users\\HP\\.nuget\\packages\\uipath.webapi.activities\\1.11.1\\uipath.webapi.activities.1.11.1.nupkg.sha512"
   ],
   "logs": [
     {
@@ -452,7 +456,7 @@
       "code": "NU1103",
       "level": "Error",
       "filePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local",
-      "message": "Unable to find a stable package System.IO.Packaging with version (>= 5.0.0)\r\n  - Found 3 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 3 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect\r\n  - Found 0 version(s) in https://www.myget.org/F/workflow/api/v3/index.json\r\n  - Found 0 version(s) in Official",
+      "message": "Unable to find a stable package System.IO.Packaging with version (>= 5.0.0)\r\n  - Found 3 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 3 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect",
       "libraryId": "System.IO.Packaging",
       "targetGraphs": [
         "net6.0-windows7.0",
@@ -463,7 +467,7 @@
       "code": "NU1103",
       "level": "Error",
       "filePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local",
-      "message": "Unable to find a stable package System.Net.Http.WinHttpHandler with version (>= 5.0.0)\r\n  - Found 1 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 1 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect\r\n  - Found 0 version(s) in https://www.myget.org/F/workflow/api/v3/index.json\r\n  - Found 0 version(s) in Official",
+      "message": "Unable to find a stable package System.Net.Http.WinHttpHandler with version (>= 5.0.0)\r\n  - Found 1 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 1 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect",
       "libraryId": "System.Net.Http.WinHttpHandler",
       "targetGraphs": [
         "net6.0-windows7.0",
@@ -474,7 +478,7 @@
       "code": "NU1103",
       "level": "Error",
       "filePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local",
-      "message": "Unable to find a stable package System.DirectoryServices with version (>= 5.0.0)\r\n  - Found 1 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 1 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect\r\n  - Found 0 version(s) in https://www.myget.org/F/workflow/api/v3/index.json\r\n  - Found 0 version(s) in Official",
+      "message": "Unable to find a stable package System.DirectoryServices with version (>= 5.0.0)\r\n  - Found 1 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 1 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect",
       "libraryId": "System.DirectoryServices",
       "targetGraphs": [
         "net6.0-windows7.0",
@@ -485,7 +489,7 @@
       "code": "NU1103",
       "level": "Error",
       "filePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local",
-      "message": "Unable to find a stable package System.IO.FileSystem.AccessControl with version (>= 5.0.0)\r\n  - Found 2 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 2 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect\r\n  - Found 0 version(s) in https://www.myget.org/F/workflow/api/v3/index.json\r\n  - Found 0 version(s) in Official",
+      "message": "Unable to find a stable package System.IO.FileSystem.AccessControl with version (>= 5.0.0)\r\n  - Found 2 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 2 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect",
       "libraryId": "System.IO.FileSystem.AccessControl",
       "targetGraphs": [
         "net6.0-windows7.0",
@@ -496,7 +500,7 @@
       "code": "NU1103",
       "level": "Error",
       "filePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local",
-      "message": "Unable to find a stable package System.DirectoryServices.AccountManagement with version (>= 5.0.0)\r\n  - Found 1 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 1 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect\r\n  - Found 0 version(s) in https://www.myget.org/F/workflow/api/v3/index.json\r\n  - Found 0 version(s) in Official",
+      "message": "Unable to find a stable package System.DirectoryServices.AccountManagement with version (>= 5.0.0)\r\n  - Found 1 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 1 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect",
       "libraryId": "System.DirectoryServices.AccountManagement",
       "targetGraphs": [
         "net6.0-windows7.0",
@@ -507,7 +511,7 @@
       "code": "NU1103",
       "level": "Error",
       "filePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local",
-      "message": "Unable to find a stable package System.DirectoryServices.Protocols with version (>= 5.0.0)\r\n  - Found 1 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 1 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect\r\n  - Found 0 version(s) in https://www.myget.org/F/workflow/api/v3/index.json\r\n  - Found 0 version(s) in Official",
+      "message": "Unable to find a stable package System.DirectoryServices.Protocols with version (>= 5.0.0)\r\n  - Found 1 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 1 version(s) in Local [ Nearest version: 6.0.0-preview.1.21102.12 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect",
       "libraryId": "System.DirectoryServices.Protocols",
       "targetGraphs": [
         "net6.0-windows7.0",
@@ -518,7 +522,7 @@
       "code": "NU1102",
       "level": "Error",
       "filePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local",
-      "message": "Unable to find package System.Security.Cryptography.Pkcs with version (>= 6.0.0)\r\n  - Found 1 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 5.0.0 ]\r\n  - Found 1 version(s) in Local [ Nearest version: 5.0.0 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect\r\n  - Found 0 version(s) in https://www.myget.org/F/workflow/api/v3/index.json\r\n  - Found 0 version(s) in Official",
+      "message": "Unable to find package System.Security.Cryptography.Pkcs with version (>= 6.0.0)\r\n  - Found 1 version(s) in C:\\Program Files\\UiPath\\Studio\\Packages [ Nearest version: 5.0.0 ]\r\n  - Found 1 version(s) in Local [ Nearest version: 5.0.0 ]\r\n  - Found 0 version(s) in https://api.nuget.org/v3/index.json\r\n  - Found 0 version(s) in nuget.org\r\n  - Found 0 version(s) in https://gallery.uipath.com/api/v3/index.json\r\n  - Found 0 version(s) in Connect",
       "libraryId": "System.Security.Cryptography.Pkcs",
       "targetGraphs": [
         "net6.0-windows7.0",
@@ -529,7 +533,7 @@
       "code": "NU1101",
       "level": "Error",
       "filePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local",
-      "message": "Unable to find package runtime.linux-arm.runtime.native.System.IO.Ports. No packages exist with this id in source(s): C:\\Program Files\\UiPath\\Studio\\Packages, Connect, https://api.nuget.org/v3/index.json, https://gallery.uipath.com/api/v3/index.json, https://www.myget.org/F/workflow/api/v3/index.json, Local, nuget.org, Official",
+      "message": "Unable to find package runtime.linux-arm.runtime.native.System.IO.Ports. No packages exist with this id in source(s): C:\\Program Files\\UiPath\\Studio\\Packages, Connect, https://api.nuget.org/v3/index.json, https://gallery.uipath.com/api/v3/index.json, Local, nuget.org",
       "libraryId": "runtime.linux-arm.runtime.native.System.IO.Ports",
       "targetGraphs": [
         "net6.0-windows7.0",
@@ -540,7 +544,7 @@
       "code": "NU1101",
       "level": "Error",
       "filePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local",
-      "message": "Unable to find package runtime.linux-arm64.runtime.native.System.IO.Ports. No packages exist with this id in source(s): C:\\Program Files\\UiPath\\Studio\\Packages, Connect, https://api.nuget.org/v3/index.json, https://gallery.uipath.com/api/v3/index.json, https://www.myget.org/F/workflow/api/v3/index.json, Local, nuget.org, Official",
+      "message": "Unable to find package runtime.linux-arm64.runtime.native.System.IO.Ports. No packages exist with this id in source(s): C:\\Program Files\\UiPath\\Studio\\Packages, Connect, https://api.nuget.org/v3/index.json, https://gallery.uipath.com/api/v3/index.json, Local, nuget.org",
       "libraryId": "runtime.linux-arm64.runtime.native.System.IO.Ports",
       "targetGraphs": [
         "net6.0-windows7.0",
@@ -551,7 +555,7 @@
       "code": "NU1101",
       "level": "Error",
       "filePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local",
-      "message": "Unable to find package runtime.linux-x64.runtime.native.System.IO.Ports. No packages exist with this id in source(s): C:\\Program Files\\UiPath\\Studio\\Packages, Connect, https://api.nuget.org/v3/index.json, https://gallery.uipath.com/api/v3/index.json, https://www.myget.org/F/workflow/api/v3/index.json, Local, nuget.org, Official",
+      "message": "Unable to find package runtime.linux-x64.runtime.native.System.IO.Ports. No packages exist with this id in source(s): C:\\Program Files\\UiPath\\Studio\\Packages, Connect, https://api.nuget.org/v3/index.json, https://gallery.uipath.com/api/v3/index.json, Local, nuget.org",
       "libraryId": "runtime.linux-x64.runtime.native.System.IO.Ports",
       "targetGraphs": [
         "net6.0-windows7.0",
@@ -562,7 +566,7 @@
       "code": "NU1101",
       "level": "Error",
       "filePath": "C:\\Users\\HP\\Documents\\UiPath\\Moja\\.local",
-      "message": "Unable to find package runtime.osx-x64.runtime.native.System.IO.Ports. No packages exist with this id in source(s): C:\\Program Files\\UiPath\\Studio\\Packages, Connect, https://api.nuget.org/v3/index.json, https://gallery.uipath.com/api/v3/index.json, https://www.myget.org/F/workflow/api/v3/index.json, Local, nuget.org, Official",
+      "message": "Unable to find package runtime.osx-x64.runtime.native.System.IO.Ports. No packages exist with this id in source(s): C:\\Program Files\\UiPath\\Studio\\Packages, Connect, https://api.nuget.org/v3/index.json, https://gallery.uipath.com/api/v3/index.json, Local, nuget.org",
       "libraryId": "runtime.osx-x64.runtime.native.System.IO.Ports",
       "targetGraphs": [
         "net6.0-windows7.0",
